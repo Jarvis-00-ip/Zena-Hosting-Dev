@@ -120,9 +120,15 @@ section:nth-child(even) {
     color: var(--color-text-light);
 }
 
-.lantern-icon {
-    width: 40px;
+.logo-img {
     height: 40px;
+    width: auto;
+    border-radius: 4px;
+}
+
+/* Old SVG class for reference logic cleanup */
+.lantern-icon {
+    display: none;
 }
 
 .nav-list {
@@ -165,28 +171,29 @@ section:nth-child(even) {
     align-items: center;
     justify-content: center;
     text-align: center;
-    background: url('https://images.unsplash.com/photo-1548685913-fe6bf731e844?q=80&w=1920&auto=format&fit=crop') no-repeat center center/cover;
-    /* Placeholder specific Ligurian sea/lantern image if available, otherwise generic sea */
     position: relative;
-}
-
-.hero::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 51, 102, 0.6);
-    /* Overlay */
+    background: var(--color-primary);
+    /* Fallback */
+    overflow: hidden;
 }
 
 .hero-content {
     position: relative;
     /* Above overlay */
-    z-index: 1;
+    z-index: 2;
+    /* Increased Z-index to sit above Vanta canvas */
     color: var(--color-text-light);
     max-width: 800px;
+}
+
+.hero-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid var(--color-accent);
+    margin-bottom: 20px;
+    object-fit: cover;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
 }
 
 .hero-title {
@@ -199,6 +206,28 @@ section:nth-child(even) {
 .hero-subtitle {
     font-size: 1.5rem;
     margin-bottom: 20px;
+    min-height: 1.6em;
+    /* Prevent layout shift */
+}
+
+/* Typewriter Cursor */
+.cursor {
+    display: inline-block;
+    width: 2px;
+    background-color: var(--color-accent);
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
 }
 
 /* Portfolio Tiers */
@@ -235,6 +264,13 @@ section:nth-child(even) {
     color: var(--color-primary);
     font-size: 1.8rem;
     margin-bottom: 10px;
+}
+
+.tier-price {
+    font-size: 1.2rem;
+    color: var(--color-accent);
+    margin-bottom: 15px;
+    font-weight: 500;
 }
 
 /* Infrastructure */
@@ -440,4 +476,60 @@ section:nth-child(even) {
 .section-subtitle {
     margin-bottom: 30px;
     color: #666;
+}
+
+/* WhatsApp Float */
+.whatsapp-float {
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    background-color: #25d366;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 1500;
+    transition: all 0.3s;
+    animation: pulse 2s infinite;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    background-color: #128c7e;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+    }
+
+    70% {
+        box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+/* Testimonials */
+.testimonials .tier-card {
+    text-align: left;
+}
+
+.stars {
+    color: var(--color-accent);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.testimonial-author {
+    margin-top: 15px;
+    font-weight: bold;
+    color: var(--color-primary);
+    font-style: italic;
 }

@@ -1,5 +1,63 @@
 document.addEventListener('DOMContentLoaded', () => {
 
+    // --- Vanta.js 3D Background ---
+    try {
+        VANTA.WAVES({
+            el: "#hero",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x003366, /* Primary Blue */
+            shininess: 35.00,
+            waveHeight: 15.00,
+            waveSpeed: 0.80,
+            zoom: 0.85
+        });
+    } catch (e) {
+        console.log("Vanta JS failed to load (offline?):", e);
+    }
+
+    // --- Typewriter Effect ---
+    const textElement = document.getElementById('typewriter');
+    if (textElement) {
+        const phrases = ["Sistemista", "Progettista Web", "Problem Solver"];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        let typeSpeed = 100;
+
+        function type() {
+            const currentPhrase = phrases[phraseIndex];
+
+            if (isDeleting) {
+                textElement.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+                typeSpeed = 50; // Faster deleting
+            } else {
+                textElement.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+                typeSpeed = 100; // Normal typing
+            }
+
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                isDeleting = true;
+                typeSpeed = 2000; // Pause at end
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+                typeSpeed = 500; // Pause before new word
+            }
+
+            setTimeout(type, typeSpeed);
+        }
+
+        setTimeout(type, 1000);
+    }
+
     // --- Smooth Scrolling ---
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {

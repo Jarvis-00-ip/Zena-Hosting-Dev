@@ -15,6 +15,10 @@
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap"
         rel="stylesheet">
 
+    <!-- Vanta.js & Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanta/0.5.24/vanta.waves.min.js"></script>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -23,14 +27,8 @@
     <!-- Header -->
     <header class="header">
         <div class="container header-container">
-            <a href="#" class="logo">
-                <svg class="lantern-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M12 2L14 6H10L12 2Z" fill="var(--color-accent)" />
-                    <rect x="9" y="6" width="6" height="8" rx="1" stroke="var(--color-accent)" stroke-width="2" />
-                    <rect x="8" y="14" width="8" height="2" fill="var(--color-accent)" />
-                    <rect x="7" y="16" width="10" height="6" rx="1" stroke="var(--color-accent)" stroke-width="2" />
-                    <path d="M12 8V12" stroke="var(--color-accent)" stroke-width="2" />
-                </svg>
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Lanterna Digitale Logo" class="logo-img">
                 <span class="brand-name">Lanterna Digitale</span>
             </a>
             <nav class="nav">
@@ -51,8 +49,11 @@
     <!-- Hero Section -->
     <section id="hero" class="hero">
         <div class="container hero-content hidden">
+            <!-- Optional: Hero Image Avatar -->
+            <img src="logo.png" alt="Pietro Curcio" class="hero-avatar">
             <h1 class="hero-title">Illumina la Tua Presenza Digitale</h1>
-            <h2 class="hero-subtitle">Pietro – Sistemista & Progettista Web</h2>
+            <h2 class="hero-subtitle">Pietro – <span id="typewriter" class="typewriter-text"></span><span
+                    class="cursor">|</span></h2>
             <p class="hero-desc">Progettiamo esperienze digitali solide ed eleganti, ispirate alla guida sicura della
                 Lanterna. Soluzioni web performanti per il tuo business.</p>
             <a href="#portfolio" class="btn btn-primary">Scopri i Tier</a>
@@ -73,8 +74,9 @@
                             <circle cx="12" cy="15" r="3" />
                         </svg> <!-- Anchor styled icon placeholder -->
                     </div>
-                    <h3>L'Ancora</h3>
-                    <p>Pagine Vetrina Essenziali</p>
+                    <h3>Sito Vetrina Semplice</h3>
+                    <p>Per chi vuole essere online subito.</p>
+                    <p class="tier-price">Da <strong>€290</strong> + €50/anno</p>
                     <button class="btn btn-outline tier-btn">Dettagli</button>
                 </div>
 
@@ -86,8 +88,9 @@
                             <path d="M16.24 7.76L14.12 14.12L7.76 16.24L9.88 9.88L16.24 7.76Z" />
                         </svg> <!-- Compass icon -->
                     </div>
-                    <h3>La Bussola</h3>
-                    <p>Portali Business con Hosting HA</p>
+                    <h3>Sito Aziendale Completo</h3>
+                    <p>Fatti trovare e spiega cosa fai.</p>
+                    <p class="tier-price">Da <strong>€750</strong> + €120/anno</p>
                     <button class="btn btn-outline tier-btn">Dettagli</button>
                 </div>
 
@@ -102,8 +105,9 @@
                             <path d="M12 6V2" />
                         </svg> <!-- Lighthouse styled icon placeholder -->
                     </div>
-                    <h3>Il Faro</h3>
-                    <p>Tour Immobiliari 3D Premium</p>
+                    <h3>Esperienza 3D & Immersiva</h3>
+                    <p>Stupisci i tuoi clienti.</p>
+                    <p class="tier-price">Da <strong>€1.800</strong></p>
                     <button class="btn btn-outline tier-btn">Dettagli</button>
                 </div>
 
@@ -156,6 +160,26 @@
                             data-url="https://jarvis-00-ip.github.io/GT-Metal-Works/"
                             style="font-size: 0.9rem; padding: 8px 16px;">Anteprima</button>
                     </div>
+
+                    <!-- Project 3 -->
+                    <div class="tier-card hidden">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                            </svg> <!-- Wrench/Repair icon -->
+                        </div>
+                        <h3>Carrozzeria Maury</h3>
+                        <p>Sito vetrina per autofficina.</p>
+                        <div class="btn-group"
+                            style="margin-top: 15px; display: flex; gap: 10px; justify-content: center;">
+                            <a href="https://jarvis-00-ip.github.io/Carrozzeria-maury/" target="_blank"
+                                class="btn btn-outline" style="font-size: 0.9rem; padding: 8px 16px;">Visita Sito</a>
+                            <button class="btn btn-primary preview-btn"
+                                data-url="https://jarvis-00-ip.github.io/Carrozzeria-maury/"
+                                style="font-size: 0.9rem; padding: 8px 16px;">Anteprima</button>
+                        </div>
+                    </div>
                 </div>
 
             </div>
@@ -169,14 +193,13 @@
     <div id="modal-tier-1" class="modal">
         <button class="modal-close">&times;</button>
         <div class="modal-content">
-            <h2>L'Ancora - Vetrina Essenziale</h2>
-            <p class="modal-desc">Ideale per professionisti e piccole attività che necessitano di una presenza web
-                solida e veloce. Un sito monopagina o multipagina essenziale, ottimizzato per la velocità.</p>
+            <h2>Sito Vetrina - Essenziale</h2>
+            <p class="modal-desc">Ideale per iniziare. Un sito veloce, pulito e facile da navigare.</p>
             <ul class="feature-list">
-                <li>Design Responsive</li>
-                <li>Ottimizzazione SEO Base</li>
-                <li>Hosting Incluso (Standard)</li>
-                <li>Modulo Contatti</li>
+                <li>Design Moderno su misura</li>
+                <li>Ottimizzato per Google (SEO Base)</li>
+                <li>Hosting Veloce incluso</li>
+                <li>Modulo Contatti e Mappa</li>
             </ul>
             <button class="btn btn-primary">Richiedi Preventivo</button>
         </div>
@@ -186,14 +209,13 @@
     <div id="modal-tier-2" class="modal">
         <button class="modal-close">&times;</button>
         <div class="modal-content">
-            <h2>La Bussola - Business Avanzato</h2>
-            <p class="modal-desc">Per aziende in crescita che richiedono affidabilità totale. Include hosting in High
-                Availability sul nostro cluster Proxmox.</p>
+            <h2>Sito Aziendale - Completo</h2>
+            <p class="modal-desc">Per aziende che vogliono fare sul serio. Spazio illimitato e sicurezza totale.</p>
             <ul class="feature-list">
-                <li>Sito Multi-sezione Dinamico</li>
-                <li>Hosting High Availability (HA)</li>
-                <li>Backup Giornalieri</li>
-                <li>Analisi del Traffico</li>
+                <li>Pagine illimitate (Chi Siamo, Servizi, ecc.)</li>
+                <li>Backup Giornalieri Automatici</li>
+                <li>Statistiche Visite (Privacy Friendly)</li>
+                <li>Assistenza Prioritaria</li>
             </ul>
             <button class="btn btn-primary">Richiedi Preventivo</button>
         </div>
@@ -203,14 +225,13 @@
     <div id="modal-tier-3" class="modal">
         <button class="modal-close">&times;</button>
         <div class="modal-content">
-            <h2>Il Faro - Premium 3D</h2>
-            <p class="modal-desc">L'eccellenza visiva. Integrazione di tour virtuali 3D e visualizzazioni immersive,
-                perfette per immobiliare e showroom.</p>
+            <h2>Esperienza 3D - Premium</h2>
+            <p class="modal-desc">Lascia il segno con un sito che immerge il visitatore nel tuo mondo.</p>
             <ul class="feature-list">
-                <li>Tour 3D Interattivi</li>
-                <li>Grafica WebGL Avanzata</li>
-                <li>Hosting Performance Dedicato</li>
-                <li>Consulenza Design Premium</li>
+                <li>Tour Virtuali 3D Integrati</li>
+                <li>Grafica Animata ad Alto Impatto</li>
+                <li>Server Dedicato ad Alte Prestazioni</li>
+                <li>Consulenza Design Esclusiva</li>
             </ul>
             <button class="btn btn-primary">Richiedi Preventivo</button>
         </div>
@@ -251,6 +272,38 @@
                     <circle cx="130" cy="80" r="3" fill="#28a745" />
                     <circle cx="130" cy="110" r="3" fill="#28a745" />
                 </svg>
+            </div>
+        </div>
+    </section>
+
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section-padding">
+        <div class="container">
+            <h2 class="section-title text-center hidden">Dicono di Noi</h2>
+            <div class="tiers-grid">
+                <!-- Testimonial 1 -->
+                <div class="tier-card hidden">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Pietro ha trasformato il nostro sito vetrina in un'esperienza
+                        velocissima. Professionale e preciso."</p>
+                    <p class="testimonial-author">- Marco R., Ristoratore</p>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="tier-card hidden">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"La Lanterna Digitale è una garanzia. Il supporto per l'hosting HA ci fa
+                        dormire sonni tranquilli."</p>
+                    <p class="testimonial-author">- Giulia V., Startupper</p>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="tier-card hidden">
+                    <div class="stars">★★★★☆</div>
+                    <p class="testimonial-text">"Ottima comunicazione e design davvero elegante. Il tour 3D ha
+                        impressionato i miei clienti."</p>
+                    <p class="testimonial-author">- Luca B., Agente Immobiliare</p>
+                </div>
             </div>
         </div>
     </section>
@@ -326,6 +379,14 @@
         <button id="accept-cookies" class="btn btn-primary"
             style="padding: 8px 16px; font-size: 0.9rem;">Accetta</button>
     </div>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/393479915000" class="whatsapp-float" target="_blank" aria-label="Chatta su WhatsApp">
+        <svg viewBox="0 0 24 24" fill="white" width="32" height="32">
+            <path
+                d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.592 2.654-.696c1.025.558 1.83.704 2.805.705 3.181 0 5.769-2.587 5.769-5.766.001-3.181-2.584-5.768-5.768-5.768zm9.263 4.906c0 6.133-5.018 11.082-11.127 11.085-1.745.001-3.376-.43-4.832-1.18l-5.337 1.4 1.428-5.185c-1.002-1.733-1.636-3.83-1.634-6.12 0-6.134 5.016-11.128 11.089-11.128 6.104 0 11.076 4.975 11.076 11.086c.001.015.004.028.004.043h-2.12-.005c.004-.015.007-.028.007-.043 0-4.943-4.004-8.963-8.966-8.963-4.965 0-8.98 4.023-8.982 8.966-.001 1.84.58 3.532 1.571 4.931l1.109 1.564-.78 2.822 2.894-.759 1.498 1.155c1.474 1.134 3.018 1.309 4.69 1.31 4.964-.002 8.968-4.026 8.968-8.968 0-4.945-4.006-8.968-8.973-8.968 0 0 .005-.001.007-.001h2.12c-.004.001-.009.001-.013.001z" />
+        </svg>
+    </a>
 
     <script src="script.js"></script>
 </body>
