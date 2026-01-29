@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lanterna Digitale - Pietro Curcio</title>
+    <meta name="description"
+        content="Siti web portfolio interattivi e ad alte prestazioni. Pietro Curcio - Sistemista & Progettista Web.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <svg class="lantern-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L14 6H10L12 2Z" fill="var(--color-accent)" />
+                    <rect x="9" y="6" width="6" height="8" rx="1" stroke="var(--color-accent)" stroke-width="2" />
+                    <rect x="8" y="14" width="8" height="2" fill="var(--color-accent)" />
+                    <rect x="7" y="16" width="10" height="6" rx="1" stroke="var(--color-accent)" stroke-width="2" />
+                    <path d="M12 8V12" stroke="var(--color-accent)" stroke-width="2" />
+                </svg>
+                <span class="brand-name">Lanterna Digitale</span>
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#portfolio">Servizi</a></li>
+                    <li><a href="#showcase">Progetti</a></li>
+                    <li><a href="#infrastructure">Infrastruttura</a></li>
+                    <li><a href="#contact">Contatti</a></li>
+                </ul>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container hero-content hidden">
+            <h1 class="hero-title">Illumina la Tua Presenza Digitale</h1>
+            <h2 class="hero-subtitle">Pietro – Sistemista & Progettista Web</h2>
+            <p class="hero-desc">Progettiamo esperienze digitali solide ed eleganti, ispirate alla guida sicura della
+                Lanterna. Soluzioni web performanti per il tuo business.</p>
+            <a href="#portfolio" class="btn btn-primary">Scopri i Tier</a>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section-padding">
+        <div class="container">
+            <h2 class="section-title text-center hidden">I Nostri Servizi: Una Guida per Ogni Esigenza</h2>
+            <div class="tiers-grid">
+
+                <!-- Tier 1 -->
+                <div class="tier-card hidden" data-tier="1">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2C12 2 5 9 5 15C5 19 8 22 12 22C16 22 19 19 19 15C19 9 12 2 12 2Z" />
+                            <circle cx="12" cy="15" r="3" />
+                        </svg> <!-- Anchor styled icon placeholder -->
+                    </div>
+                    <h3>L'Ancora</h3>
+                    <p>Pagine Vetrina Essenziali</p>
+                    <button class="btn btn-outline tier-btn">Dettagli</button>
+                </div>
+
+                <!-- Tier 2 -->
+                <div class="tier-card hidden" data-tier="2">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M16.24 7.76L14.12 14.12L7.76 16.24L9.88 9.88L16.24 7.76Z" />
+                        </svg> <!-- Compass icon -->
+                    </div>
+                    <h3>La Bussola</h3>
+                    <p>Portali Business con Hosting HA</p>
+                    <button class="btn btn-outline tier-btn">Dettagli</button>
+                </div>
+
+                <!-- Tier 3 -->
+                <div class="tier-card hidden" data-tier="3">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L14 6H10L12 2Z" />
+                            <path d="M6 22H18" />
+                            <path d="M7 22L9 6" />
+                            <path d="M17 22L15 6" />
+                            <path d="M12 6V2" />
+                        </svg> <!-- Lighthouse styled icon placeholder -->
+                    </div>
+                    <h3>Il Faro</h3>
+                    <p>Tour Immobiliari 3D Premium</p>
+                    <button class="btn btn-outline tier-btn">Dettagli</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Showcase Section (Progetti Realizzati) -->
+    <section id="showcase" class="showcase section-padding" style="background-color: #fff;">
+        <div class="container">
+            <h2 class="section-title text-center hidden">Progetti Realizzati</h2>
+            <p class="text-center section-subtitle hidden">Esplora alcune delle nostre realizzazioni in ambiti diversi.
+            </p>
+
+            <div class="tiers-grid"> <!-- Reusing grid layout -->
+
+                <!-- Project 1 -->
+                <div class="tier-card hidden">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" />
+                            <path d="M2 17L12 22L22 17" />
+                            <path d="M2 12L12 17L22 12" />
+                        </svg> <!-- Abstract layers icon -->
+                    </div>
+                    <h3>Fili di Creatività</h3>
+                    <p>Sito web creativo e dinamico.</p>
+                    <div class="btn-group" style="margin-top: 15px; display: flex; gap: 10px; justify-content: center;">
+                        <a href="https://filidicreativita.com/" target="_blank" class="btn btn-outline"
+                            style="font-size: 0.9rem; padding: 8px 16px;">Visita Sito</a>
+                        <button class="btn btn-primary preview-btn" data-url="https://filidicreativita.com/"
+                            style="font-size: 0.9rem; padding: 8px 16px;">Anteprima</button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="tier-card hidden">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9L12 15L18 9" />
+                        </svg> <!-- Metal/Industrial placeholder -->
+                        <path stroke="currentColor" stroke-width="2" d="M3 3h18v18H3z" />
+                    </div>
+                    <h3>GT Metal Works</h3>
+                    <p>Portfolio per lavorazioni metalliche.</p>
+                    <div class="btn-group" style="margin-top: 15px; display: flex; gap: 10px; justify-content: center;">
+                        <a href="https://jarvis-00-ip.github.io/GT-Metal-Works/" target="_blank" class="btn btn-outline"
+                            style="font-size: 0.9rem; padding: 8px 16px;">Visita Sito</a>
+                        <button class="btn btn-primary preview-btn"
+                            data-url="https://jarvis-00-ip.github.io/GT-Metal-Works/"
+                            style="font-size: 0.9rem; padding: 8px 16px;">Anteprima</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals (Hidden by default) -->
+    <div id="modal-overlay" class="modal-overlay"></div>
+
+    <!-- Modal Tier 1 -->
+    <div id="modal-tier-1" class="modal">
+        <button class="modal-close">&times;</button>
+        <div class="modal-content">
+            <h2>L'Ancora - Vetrina Essenziale</h2>
+            <p class="modal-desc">Ideale per professionisti e piccole attività che necessitano di una presenza web
+                solida e veloce. Un sito monopagina o multipagina essenziale, ottimizzato per la velocità.</p>
+            <ul class="feature-list">
+                <li>Design Responsive</li>
+                <li>Ottimizzazione SEO Base</li>
+                <li>Hosting Incluso (Standard)</li>
+                <li>Modulo Contatti</li>
+            </ul>
+            <button class="btn btn-primary">Richiedi Preventivo</button>
+        </div>
+    </div>
+
+    <!-- Modal Tier 2 -->
+    <div id="modal-tier-2" class="modal">
+        <button class="modal-close">&times;</button>
+        <div class="modal-content">
+            <h2>La Bussola - Business Avanzato</h2>
+            <p class="modal-desc">Per aziende in crescita che richiedono affidabilità totale. Include hosting in High
+                Availability sul nostro cluster Proxmox.</p>
+            <ul class="feature-list">
+                <li>Sito Multi-sezione Dinamico</li>
+                <li>Hosting High Availability (HA)</li>
+                <li>Backup Giornalieri</li>
+                <li>Analisi del Traffico</li>
+            </ul>
+            <button class="btn btn-primary">Richiedi Preventivo</button>
+        </div>
+    </div>
+
+    <!-- Modal Tier 3 -->
+    <div id="modal-tier-3" class="modal">
+        <button class="modal-close">&times;</button>
+        <div class="modal-content">
+            <h2>Il Faro - Premium 3D</h2>
+            <p class="modal-desc">L'eccellenza visiva. Integrazione di tour virtuali 3D e visualizzazioni immersive,
+                perfette per immobiliare e showroom.</p>
+            <ul class="feature-list">
+                <li>Tour 3D Interattivi</li>
+                <li>Grafica WebGL Avanzata</li>
+                <li>Hosting Performance Dedicato</li>
+                <li>Consulenza Design Premium</li>
+            </ul>
+            <button class="btn btn-primary">Richiedi Preventivo</button>
+        </div>
+    </div>
+
+    <!-- Modal Preview (Iframe) -->
+    <div id="modal-preview" class="modal modal-xl">
+        <button class="modal-close">&times;</button>
+        <div class="modal-content" style="padding: 0; overflow: hidden; height: 80vh;">
+            <iframe id="preview-frame" src="" style="width: 100%; height: 100%; border: none;"></iframe>
+        </div>
+    </div>
+
+    <!-- Infrastructure Section -->
+    <section id="infrastructure" class="infrastructure section-padding">
+        <div class="container infra-grid">
+            <div class="infra-text hidden">
+                <h2 class="section-title">La Nostra Infrastruttura</h2>
+                <p>Stabilità e Performance non sono opzionali. Gestiamo internamente la nostra infrastruttura on-premise
+                    per garantire il controllo totale.</p>
+                <ul class="infra-list">
+                    <li>Server HP Enterprise</li>
+                    <li>Cluster Proxmox HA</li>
+                    <li>Ridondanza e Backup</li>
+                    <li>Monitoraggio h24</li>
+                </ul>
+            </div>
+            <div class="infra-visual hidden">
+                <svg class="server-svg" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Stylized Server Rack -->
+                    <rect x="50" y="20" width="100" height="160" rx="5" stroke="var(--color-primary)" stroke-width="4"
+                        fill="var(--color-bg-neutral)" />
+                    <rect x="60" y="40" width="80" height="20" rx="2" fill="var(--color-secondary)" opacity="0.3" />
+                    <rect x="60" y="70" width="80" height="20" rx="2" fill="var(--color-secondary)" opacity="0.3" />
+                    <rect x="60" y="100" width="80" height="20" rx="2" fill="var(--color-secondary)" opacity="0.3" />
+                    <rect x="60" y="130" width="80" height="20" rx="2" fill="var(--color-secondary)" opacity="0.3" />
+                    <circle cx="130" cy="50" r="3" fill="var(--color-accent)" />
+                    <circle cx="130" cy="80" r="3" fill="#28a745" />
+                    <circle cx="130" cy="110" r="3" fill="#28a745" />
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Policy Text -->
+    <section id="policy" class="policy section-padding">
+        <div class="container text-center hidden">
+            <h2>Focalizzati sulla Vetrina, Non sull'E-commerce</h2>
+            <p>Siamo specializzati nel far risplendere il tuo marchio. Creiamo portali vetrina ad alte prestazioni per
+                presentare la tua attività al mondo, senza la complessità della gestione transazionale diretta.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container contact-container">
+            <h2 class="section-title text-center hidden">Contattaci</h2>
+            <form id="contact-form" class="hidden">
+                <div class="form-group">
+                    <label for="name">Nome</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Messaggio</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Invia Messaggio</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Lanterna Digitale</h3>
+                <p>Illumina il tuo business con soluzioni web solide e performanti.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Contatti</h3>
+                <p><strong>Pietro Curcio</strong></p>
+                <p><a href="mailto:pietrocurcio2000@gmail.com">pietrocurcio2000@gmail.com</a></p>
+                <p><a href="tel:+393479915000">+39 347 991 5000</a></p>
+            </div>
+            <div class="footer-col">
+                <h3>Social</h3>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                        </svg>
+                    </a>
+                    <!-- Add more social icons as needed -->
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Legal</h3>
+                <p><a href="privacy.html">Privacy & Cookie Policy</a></p>
+                <p>&copy; 2026 Pietro Curcio. Tutti i diritti riservati.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Banner -->
+    <div id="cookie-banner" class="cookie-banner hidden-banner">
+        <p>Questo sito utilizza cookie per migliorare la tua esperienza. Continuando a navigare accetti la nostra <a
+                href="privacy.html">Cookie Policy</a>.</p>
+        <button id="accept-cookies" class="btn btn-primary"
+            style="padding: 8px 16px; font-size: 0.9rem;">Accetta</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
